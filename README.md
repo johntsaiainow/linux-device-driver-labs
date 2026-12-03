@@ -1,6 +1,35 @@
-# Linux Device Driver Labs
+<p align="center"><img src="docs/branding/banner.svg" alt="Linux Device Driver Labs — From Kernel to Hardware" width="100%"></p>
 
-**English | [繁體中文](README_TW.md)**
+<p align="center"><strong>From Kernel to Hardware.</strong></p>
+
+<p align="center">
+  <img alt="14 labs" src="https://img.shields.io/badge/labs-14-c69e68">
+  <img alt="Languages English and Traditional Chinese" src="https://img.shields.io/badge/languages-EN_%7C_ZH--TW-30798d">
+  <img alt="QEMU and Raspberry Pi" src="https://img.shields.io/badge/platforms-QEMU_%7C_Raspberry_Pi-236b79">
+  <img alt="Kernel driver development" src="https://img.shields.io/badge/focus-Linux_Drivers-24465b">
+</p>
+
+<p align="center">
+  <a href="README_TW.md">繁體中文</a> ·
+  <a href="Linux_Device_Driver_Labs_EN/README.md">English Labs</a> ·
+  <a href="Linux_Device_Driver_Labs_ZH/README.md">中文實驗</a> ·
+  <a href="learning-journey.md">Learning Journey</a>
+</p>
+
+---
+
+## Learning Path: Kernel to Physical Hardware
+
+<table>
+<tr><td align="center"><strong>01–04</strong><br>Kernel Fundamentals<br><sub>module · /dev · poll · GPIO</sub></td>
+<td align="center"><strong>05–08</strong><br>Peripheral Drivers<br><sub>I²C · SPI · IIO · rebinding</sub></td></tr>
+<tr><td align="center"><strong>09–13</strong><br>Device Connectivity<br><sub>USB · V4L2 · BLE · A2DP/HFP</sub></td>
+<td align="center"><strong>14</strong><br>Deployment<br><sub>Yocto · external module</sub></td></tr>
+</table>
+
+**Validation principle:** examples are learning material, not a claim that every kernel version or hardware setup has passed physical testing.
+
+---
 
 [Learning Journey](learning-journey.md) · [學習感言](學習感言.md)
 
