@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Linux Device Driver Labs chip and terminal logo"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071626"/><stop offset="1" stop-color="#17445a"/></linearGradient><linearGradient id="g"><stop stop-color="#f7dfac"/><stop offset="1" stop-color="#be955f"/></linearGradient><linearGradient id="c"><stop stop-color="#a5efe3"/><stop offset="1" stop-color="#56a6c1"/></linearGradient></defs>
+<rect width="512" height="512" rx="104" fill="url(#bg)"/><rect x="16" y="16" width="480" height="480" rx="95" fill="none" stroke="#d4b078" stroke-width="8"/>
+<g stroke="url(#c)" stroke-width="12" stroke-linecap="round"><path d="M175 72V135 M256 72V135 M337 72V135 M175 377V440 M256 377V440 M337 377V440 M72 175H135 M72 256H135 M72 337H135 M377 175H440 M377 256H440 M377 337H440"/></g>
+<rect x="134" y="134" width="244" height="244" rx="36" fill="#0b283c" stroke="url(#c)" stroke-width="9"/>
+<path d="M183 198L243 256L183 315 M270 316H330" fill="none" stroke="url(#g)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="348" cy="164" r="7" fill="#82dcd4"/>
+</svg>
