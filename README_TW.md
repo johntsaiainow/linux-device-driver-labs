@@ -1,6 +1,35 @@
-# Linux 裝置驅動程式實作教材
+<p align="center"><img src="docs/branding/banner.svg" alt="Linux Device Driver Labs — From Kernel to Hardware" width="100%"></p>
 
-**[English](README.md) | 繁體中文**
+<p align="center"><strong>從核心走向硬體，讓每個訊號都有跡可循。</strong></p>
+
+<p align="center">
+  <img alt="14 labs" src="https://img.shields.io/badge/labs-14-c69e68">
+  <img alt="Languages English and Traditional Chinese" src="https://img.shields.io/badge/languages-EN_%7C_ZH--TW-30798d">
+  <img alt="QEMU and Raspberry Pi" src="https://img.shields.io/badge/platforms-QEMU_%7C_Raspberry_Pi-236b79">
+  <img alt="Kernel driver development" src="https://img.shields.io/badge/focus-Linux_Drivers-24465b">
+</p>
+
+<p align="center">
+  <a href="README.md">English</a> ·
+  <a href="Linux_Device_Driver_Labs_EN/README.md">English Labs</a> ·
+  <a href="Linux_Device_Driver_Labs_ZH/README.md">中文實驗</a> ·
+  <a href="學習感言.md">學習感言</a>
+</p>
+
+---
+
+## 由核心到實機的學習路線
+
+<table>
+<tr><td align="center"><strong>01–04</strong><br>核心與裝置介面<br><sub>module · /dev · poll · GPIO</sub></td>
+<td align="center"><strong>05–08</strong><br>周邊與驅動生命週期<br><sub>I²C · SPI · IIO · rebinding</sub></td></tr>
+<tr><td align="center"><strong>09–13</strong><br>裝置通訊與音視訊<br><sub>USB · V4L2 · BLE · A2DP/HFP</sub></td>
+<td align="center"><strong>14</strong><br>系統部署<br><sub>Yocto · external module</sub></td></tr>
+</table>
+
+**驗證原則：** 示範指令不等於所有核心版本與硬體平台都已完成實測。請依目標核心與實體周邊確認。
+
+---
 
 [學習感言](學習感言.md) · [Learning Journey](learning-journey.md)
 
